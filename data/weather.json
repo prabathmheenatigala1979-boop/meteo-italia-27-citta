@@ -1,12 +1,12 @@
 {
   "status": "ok",
   "title": "Previsioni Meteo Italia — 27 città",
-  "generated_at_italy": "2026-12-16T04:48+01:00",
-  "generated_at_label": "16/12/2026 alle ore 04:48",
+  "generated_at_italy": "2026-12-16T20:00+01:00",
+  "generated_at_label": "16/12/2026 alle ore 20:00",
   "timezone": "Europe/Rome",
   "model": "ECMWF IFS Open Data 0,25°",
-  "model_run_utc": "2026-12-15T00:00+00:00",
-  "model_run_label": "15/12/2026 — 00:00 UTC",
+  "model_run_utc": "2026-12-16T00:00+00:00",
+  "model_run_label": "16/12/2026 — 00:00 UTC",
   "source_mirror": "google",
   "forecast_type": "indicative_model_output",
   "notice_it": "Previsioni indicative elaborate automaticamente dal modello ECMWF IFS. Non costituiscono un'allerta ufficiale. Per allerte e indicazioni di sicurezza consultare sempre la Protezione Civile e le autorità locali.",
@@ -23,11 +23,11 @@
           "date": "2026-12-16",
           "description": "Parzialmente nuvoloso",
           "icon": "⛅",
-          "temperature_min_c": 4.2,
-          "temperature_max_c": 10.0,
+          "temperature_min_c": 3.1,
+          "temperature_max_c": 9.7,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 8.0,
-          "cloud_cover_percent": 65.0
+          "wind_max_kmh": 9.0,
+          "cloud_cover_percent": 78.0
         },
         {
           "day_label": "Domani",
@@ -35,21 +35,21 @@
           "description": "Molto nuvoloso",
           "icon": "☁️",
           "temperature_min_c": 3.4,
-          "temperature_max_c": 14.0,
-          "precipitation_mm": 0.0,
-          "wind_max_kmh": 10.0,
-          "cloud_cover_percent": 94.0
+          "temperature_max_c": 13.9,
+          "precipitation_mm": 0.1,
+          "wind_max_kmh": 11.0,
+          "cloud_cover_percent": 93.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
           "description": "Molto nuvoloso",
           "icon": "☁️",
-          "temperature_min_c": 8.3,
-          "temperature_max_c": 8.3,
-          "precipitation_mm": 0.5,
-          "wind_max_kmh": 13.0,
-          "cloud_cover_percent": 100.0
+          "temperature_min_c": 7.2,
+          "temperature_max_c": 15.1,
+          "precipitation_mm": 0.0,
+          "wind_max_kmh": 15.0,
+          "cloud_cover_percent": 95.0
         }
       ]
     },
@@ -64,33 +64,33 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 6.3,
+          "temperature_min_c": 5.8,
           "temperature_max_c": 13.5,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 12.0,
-          "cloud_cover_percent": 8.0
+          "wind_max_kmh": 9.0,
+          "cloud_cover_percent": 1.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
-          "description": "Molto nuvoloso",
-          "icon": "☁️",
-          "temperature_min_c": 7.1,
-          "temperature_max_c": 14.0,
+          "description": "Parzialmente nuvoloso",
+          "icon": "⛅",
+          "temperature_min_c": 6.4,
+          "temperature_max_c": 14.7,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 15.0,
-          "cloud_cover_percent": 79.0
+          "wind_max_kmh": 16.0,
+          "cloud_cover_percent": 74.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Molto nuvoloso",
-          "icon": "☁️",
-          "temperature_min_c": 9.0,
-          "temperature_max_c": 9.0,
+          "description": "Parzialmente nuvoloso",
+          "icon": "⛅",
+          "temperature_min_c": 8.5,
+          "temperature_max_c": 14.9,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 15.0,
-          "cloud_cover_percent": 100.0
+          "wind_max_kmh": 20.0,
+          "cloud_cover_percent": 66.0
         }
       ]
     },
@@ -105,33 +105,33 @@
           "date": "2026-12-16",
           "description": "Parzialmente nuvoloso",
           "icon": "⛅",
-          "temperature_min_c": 0.8,
-          "temperature_max_c": 6.5,
+          "temperature_min_c": 0.3,
+          "temperature_max_c": 6.2,
           "precipitation_mm": 0.0,
           "wind_max_kmh": 4.0,
-          "cloud_cover_percent": 61.0
+          "cloud_cover_percent": 62.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
-          "description": "Pioggia probabile",
-          "icon": "🌧️",
-          "temperature_min_c": 1.6,
-          "temperature_max_c": 4.8,
-          "precipitation_mm": 5.1,
-          "wind_max_kmh": 7.0,
+          "description": "Possibili piogge o rovesci",
+          "icon": "🌦️",
+          "temperature_min_c": 1.4,
+          "temperature_max_c": 4.4,
+          "precipitation_mm": 3.2,
+          "wind_max_kmh": 6.0,
           "cloud_cover_percent": 99.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 6.5,
-          "temperature_max_c": 6.5,
-          "precipitation_mm": 1.2,
-          "wind_max_kmh": 9.0,
-          "cloud_cover_percent": 100.0
+          "description": "Pioggia probabile",
+          "icon": "🌧️",
+          "temperature_min_c": 5.7,
+          "temperature_max_c": 14.9,
+          "precipitation_mm": 7.3,
+          "wind_max_kmh": 13.0,
+          "cloud_cover_percent": 87.0
         }
       ]
     },
@@ -146,32 +146,32 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 0.7,
+          "temperature_min_c": -1.2,
           "temperature_max_c": 9.0,
           "precipitation_mm": 0.0,
           "wind_max_kmh": 2.0,
-          "cloud_cover_percent": 17.0
+          "cloud_cover_percent": 15.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 0.4,
-          "temperature_max_c": 5.7,
-          "precipitation_mm": 1.0,
-          "wind_max_kmh": 1.0,
-          "cloud_cover_percent": 98.0
+          "description": "Molto nuvoloso",
+          "icon": "☁️",
+          "temperature_min_c": -0.6,
+          "temperature_max_c": 5.4,
+          "precipitation_mm": 0.2,
+          "wind_max_kmh": 2.0,
+          "cloud_cover_percent": 96.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 1.5,
-          "temperature_max_c": 1.5,
-          "precipitation_mm": 2.2,
-          "wind_max_kmh": 1.0,
+          "description": "Pioggia probabile",
+          "icon": "🌧️",
+          "temperature_min_c": 0.0,
+          "temperature_max_c": 1.7,
+          "precipitation_mm": 17.7,
+          "wind_max_kmh": 2.0,
           "cloud_cover_percent": 100.0
         }
       ]
@@ -185,35 +185,35 @@
         {
           "day_label": "Oggi",
           "date": "2026-12-16",
-          "description": "Parzialmente nuvoloso",
-          "icon": "⛅",
-          "temperature_min_c": 1.5,
-          "temperature_max_c": 6.2,
+          "description": "Prevalentemente sereno",
+          "icon": "☀️",
+          "temperature_min_c": 1.8,
+          "temperature_max_c": 6.5,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 6.0,
-          "cloud_cover_percent": 57.0
+          "wind_max_kmh": 5.0,
+          "cloud_cover_percent": 45.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
-          "description": "Pioggia probabile",
-          "icon": "🌧️",
-          "temperature_min_c": 3.7,
-          "temperature_max_c": 6.3,
-          "precipitation_mm": 5.9,
-          "wind_max_kmh": 13.0,
+          "description": "Possibili piogge o rovesci",
+          "icon": "🌦️",
+          "temperature_min_c": 3.4,
+          "temperature_max_c": 5.4,
+          "precipitation_mm": 4.2,
+          "wind_max_kmh": 9.0,
           "cloud_cover_percent": 100.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 7.8,
-          "temperature_max_c": 7.8,
-          "precipitation_mm": 4.2,
-          "wind_max_kmh": 15.0,
-          "cloud_cover_percent": 100.0
+          "description": "Pioggia probabile",
+          "icon": "🌧️",
+          "temperature_min_c": 6.0,
+          "temperature_max_c": 9.1,
+          "precipitation_mm": 19.9,
+          "wind_max_kmh": 21.0,
+          "cloud_cover_percent": 85.0
         }
       ]
     },
@@ -228,33 +228,33 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 8.8,
-          "temperature_max_c": 15.7,
+          "temperature_min_c": 8.5,
+          "temperature_max_c": 15.5,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 9.0,
-          "cloud_cover_percent": 45.0
+          "wind_max_kmh": 7.0,
+          "cloud_cover_percent": 35.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
-          "description": "Molto nuvoloso",
-          "icon": "☁️",
-          "temperature_min_c": 12.2,
-          "temperature_max_c": 16.5,
-          "precipitation_mm": 0.5,
-          "wind_max_kmh": 13.0,
-          "cloud_cover_percent": 88.0
+          "description": "Possibili piogge o rovesci",
+          "icon": "🌦️",
+          "temperature_min_c": 12.8,
+          "temperature_max_c": 16.7,
+          "precipitation_mm": 1.1,
+          "wind_max_kmh": 18.0,
+          "cloud_cover_percent": 78.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Prevalentemente sereno",
-          "icon": "☀️",
-          "temperature_min_c": 11.5,
-          "temperature_max_c": 11.5,
-          "precipitation_mm": 0.0,
-          "wind_max_kmh": 2.0,
-          "cloud_cover_percent": 9.0
+          "description": "Possibili piogge o rovesci",
+          "icon": "🌦️",
+          "temperature_min_c": 10.9,
+          "temperature_max_c": 17.4,
+          "precipitation_mm": 3.7,
+          "wind_max_kmh": 14.0,
+          "cloud_cover_percent": 76.0
         }
       ]
     },
@@ -269,32 +269,32 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 3.4,
+          "temperature_min_c": 3.3,
           "temperature_max_c": 14.2,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 7.0,
-          "cloud_cover_percent": 10.0
+          "wind_max_kmh": 6.0,
+          "cloud_cover_percent": 0.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Molto nuvoloso",
           "icon": "☁️",
-          "temperature_min_c": 2.1,
-          "temperature_max_c": 11.0,
+          "temperature_min_c": 2.2,
+          "temperature_max_c": 11.7,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 13.0,
-          "cloud_cover_percent": 84.0
+          "wind_max_kmh": 12.0,
+          "cloud_cover_percent": 85.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
           "description": "Possibili piogge o rovesci",
           "icon": "🌦️",
-          "temperature_min_c": 7.0,
-          "temperature_max_c": 7.0,
-          "precipitation_mm": 0.7,
-          "wind_max_kmh": 10.0,
+          "temperature_min_c": 7.2,
+          "temperature_max_c": 9.7,
+          "precipitation_mm": 4.0,
+          "wind_max_kmh": 21.0,
           "cloud_cover_percent": 98.0
         }
       ]
@@ -310,33 +310,33 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 7.4,
-          "temperature_max_c": 15.2,
+          "temperature_min_c": 7.3,
+          "temperature_max_c": 15.0,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 6.0,
-          "cloud_cover_percent": 8.0
+          "wind_max_kmh": 10.0,
+          "cloud_cover_percent": 4.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Parzialmente nuvoloso",
           "icon": "⛅",
-          "temperature_min_c": 8.4,
-          "temperature_max_c": 16.0,
+          "temperature_min_c": 7.6,
+          "temperature_max_c": 16.4,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 14.0,
-          "cloud_cover_percent": 71.0
+          "wind_max_kmh": 16.0,
+          "cloud_cover_percent": 60.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
           "description": "Molto nuvoloso",
           "icon": "☁️",
-          "temperature_min_c": 11.0,
-          "temperature_max_c": 11.0,
-          "precipitation_mm": 0.0,
-          "wind_max_kmh": 9.0,
-          "cloud_cover_percent": 100.0
+          "temperature_min_c": 9.9,
+          "temperature_max_c": 15.9,
+          "precipitation_mm": 0.2,
+          "wind_max_kmh": 11.0,
+          "cloud_cover_percent": 87.0
         }
       ]
     },
@@ -351,10 +351,10 @@
           "date": "2026-12-16",
           "description": "Parzialmente nuvoloso",
           "icon": "⛅",
-          "temperature_min_c": 12.8,
-          "temperature_max_c": 16.2,
-          "precipitation_mm": 0.0,
-          "wind_max_kmh": 17.0,
+          "temperature_min_c": 12.5,
+          "temperature_max_c": 15.9,
+          "precipitation_mm": 0.1,
+          "wind_max_kmh": 15.0,
           "cloud_cover_percent": 57.0
         },
         {
@@ -362,21 +362,21 @@
           "date": "2026-12-17",
           "description": "Possibili piogge o rovesci",
           "icon": "🌦️",
-          "temperature_min_c": 14.0,
-          "temperature_max_c": 16.4,
-          "precipitation_mm": 4.2,
-          "wind_max_kmh": 38.0,
-          "cloud_cover_percent": 100.0
+          "temperature_min_c": 13.1,
+          "temperature_max_c": 16.1,
+          "precipitation_mm": 2.4,
+          "wind_max_kmh": 37.0,
+          "cloud_cover_percent": 98.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 16.0,
-          "temperature_max_c": 16.0,
-          "precipitation_mm": 0.7,
-          "wind_max_kmh": 41.0,
+          "description": "Pioggia probabile",
+          "icon": "🌧️",
+          "temperature_min_c": 15.3,
+          "temperature_max_c": 16.7,
+          "precipitation_mm": 9.5,
+          "wind_max_kmh": 50.0,
           "cloud_cover_percent": 95.0
         }
       ]
@@ -390,35 +390,35 @@
         {
           "day_label": "Oggi",
           "date": "2026-12-16",
-          "description": "Parzialmente nuvoloso",
-          "icon": "⛅",
-          "temperature_min_c": 1.3,
+          "description": "Prevalentemente sereno",
+          "icon": "☀️",
+          "temperature_min_c": 1.0,
           "temperature_max_c": 11.5,
-          "precipitation_mm": 0.2,
-          "wind_max_kmh": 4.0,
-          "cloud_cover_percent": 56.0
+          "precipitation_mm": 0.0,
+          "wind_max_kmh": 3.0,
+          "cloud_cover_percent": 34.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
-          "description": "Pioggia probabile",
-          "icon": "🌧️",
-          "temperature_min_c": 5.7,
-          "temperature_max_c": 11.7,
-          "precipitation_mm": 6.1,
-          "wind_max_kmh": 15.0,
+          "description": "Possibili piogge o rovesci",
+          "icon": "🌦️",
+          "temperature_min_c": 5.5,
+          "temperature_max_c": 12.4,
+          "precipitation_mm": 2.2,
+          "wind_max_kmh": 13.0,
           "cloud_cover_percent": 100.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 9.8,
-          "temperature_max_c": 9.8,
-          "precipitation_mm": 2.2,
-          "wind_max_kmh": 14.0,
-          "cloud_cover_percent": 100.0
+          "description": "Pioggia a tratti intensa",
+          "icon": "🌧️",
+          "temperature_min_c": 8.0,
+          "temperature_max_c": 13.1,
+          "precipitation_mm": 35.6,
+          "wind_max_kmh": 19.0,
+          "cloud_cover_percent": 96.0
         }
       ]
     },
@@ -433,33 +433,33 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 5.8,
-          "temperature_max_c": 12.2,
+          "temperature_min_c": 5.1,
+          "temperature_max_c": 12.5,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 6.0,
-          "cloud_cover_percent": 2.0
+          "wind_max_kmh": 4.0,
+          "cloud_cover_percent": 1.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
-          "description": "Molto nuvoloso",
-          "icon": "☁️",
-          "temperature_min_c": 5.0,
-          "temperature_max_c": 9.2,
-          "precipitation_mm": 0.2,
-          "wind_max_kmh": 11.0,
-          "cloud_cover_percent": 98.0
+          "description": "Possibili piogge o rovesci",
+          "icon": "🌦️",
+          "temperature_min_c": 5.1,
+          "temperature_max_c": 9.4,
+          "precipitation_mm": 1.3,
+          "wind_max_kmh": 12.0,
+          "cloud_cover_percent": 96.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 7.5,
-          "temperature_max_c": 7.5,
-          "precipitation_mm": 3.2,
-          "wind_max_kmh": 11.0,
-          "cloud_cover_percent": 100.0
+          "description": "Pioggia a tratti intensa",
+          "icon": "🌧️",
+          "temperature_min_c": 7.4,
+          "temperature_max_c": 9.1,
+          "precipitation_mm": 22.6,
+          "wind_max_kmh": 14.0,
+          "cloud_cover_percent": 99.0
         }
       ]
     },
@@ -474,10 +474,10 @@
           "date": "2026-12-16",
           "description": "Pioggia probabile",
           "icon": "🌧️",
-          "temperature_min_c": 7.9,
-          "temperature_max_c": 9.0,
-          "precipitation_mm": 7.8,
-          "wind_max_kmh": 13.0,
+          "temperature_min_c": 8.1,
+          "temperature_max_c": 9.2,
+          "precipitation_mm": 8.2,
+          "wind_max_kmh": 14.0,
           "cloud_cover_percent": 97.0
         },
         {
@@ -485,22 +485,22 @@
           "date": "2026-12-17",
           "description": "Pioggia a tratti intensa",
           "icon": "🌧️",
-          "temperature_min_c": 6.2,
-          "temperature_max_c": 9.0,
-          "precipitation_mm": 42.2,
-          "wind_max_kmh": 11.0,
+          "temperature_min_c": 6.1,
+          "temperature_max_c": 8.6,
+          "precipitation_mm": 53.0,
+          "wind_max_kmh": 12.0,
           "cloud_cover_percent": 100.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Pioggia probabile",
+          "description": "Pioggia a tratti intensa",
           "icon": "🌧️",
-          "temperature_min_c": 4.5,
-          "temperature_max_c": 4.5,
-          "precipitation_mm": 14.9,
-          "wind_max_kmh": 7.0,
-          "cloud_cover_percent": 100.0
+          "temperature_min_c": 5.9,
+          "temperature_max_c": 8.6,
+          "precipitation_mm": 65.9,
+          "wind_max_kmh": 14.0,
+          "cloud_cover_percent": 96.0
         }
       ]
     },
@@ -515,33 +515,33 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 8.0,
-          "temperature_max_c": 13.2,
+          "temperature_min_c": 7.8,
+          "temperature_max_c": 13.5,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 5.0,
-          "cloud_cover_percent": 10.0
+          "wind_max_kmh": 6.0,
+          "cloud_cover_percent": 3.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Possibili piogge o rovesci",
           "icon": "🌦️",
-          "temperature_min_c": 8.2,
-          "temperature_max_c": 13.2,
-          "precipitation_mm": 2.4,
+          "temperature_min_c": 7.7,
+          "temperature_max_c": 13.4,
+          "precipitation_mm": 1.8,
           "wind_max_kmh": 13.0,
-          "cloud_cover_percent": 99.0
+          "cloud_cover_percent": 97.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 10.0,
-          "temperature_max_c": 10.0,
-          "precipitation_mm": 3.4,
-          "wind_max_kmh": 16.0,
-          "cloud_cover_percent": 100.0
+          "description": "Pioggia a tratti intensa",
+          "icon": "🌧️",
+          "temperature_min_c": 9.5,
+          "temperature_max_c": 13.4,
+          "precipitation_mm": 28.7,
+          "wind_max_kmh": 19.0,
+          "cloud_cover_percent": 98.0
         }
       ]
     },
@@ -556,33 +556,33 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 11.7,
+          "temperature_min_c": 10.6,
           "temperature_max_c": 15.7,
-          "precipitation_mm": 0.1,
-          "wind_max_kmh": 14.0,
-          "cloud_cover_percent": 8.0
+          "precipitation_mm": 0.0,
+          "wind_max_kmh": 12.0,
+          "cloud_cover_percent": 11.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Molto nuvoloso",
           "icon": "☁️",
-          "temperature_min_c": 8.4,
-          "temperature_max_c": 15.2,
+          "temperature_min_c": 9.7,
+          "temperature_max_c": 14.9,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 17.0,
-          "cloud_cover_percent": 86.0
+          "wind_max_kmh": 10.0,
+          "cloud_cover_percent": 79.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
           "description": "Parzialmente nuvoloso",
           "icon": "⛅",
-          "temperature_min_c": 13.5,
-          "temperature_max_c": 13.5,
-          "precipitation_mm": 0.0,
-          "wind_max_kmh": 17.0,
-          "cloud_cover_percent": 62.0
+          "temperature_min_c": 11.9,
+          "temperature_max_c": 16.1,
+          "precipitation_mm": 0.1,
+          "wind_max_kmh": 20.0,
+          "cloud_cover_percent": 48.0
         }
       ]
     },
@@ -597,32 +597,32 @@
           "date": "2026-12-16",
           "description": "Parzialmente nuvoloso",
           "icon": "⛅",
-          "temperature_min_c": -0.2,
-          "temperature_max_c": 6.6,
-          "precipitation_mm": 0.2,
+          "temperature_min_c": 0.5,
+          "temperature_max_c": 7.1,
+          "precipitation_mm": 0.0,
           "wind_max_kmh": 4.0,
-          "cloud_cover_percent": 65.0
+          "cloud_cover_percent": 64.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Pioggia probabile",
           "icon": "🌧️",
-          "temperature_min_c": 4.7,
-          "temperature_max_c": 5.7,
-          "precipitation_mm": 9.0,
-          "wind_max_kmh": 9.0,
+          "temperature_min_c": 4.9,
+          "temperature_max_c": 5.8,
+          "precipitation_mm": 8.9,
+          "wind_max_kmh": 5.0,
           "cloud_cover_percent": 100.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 5.3,
-          "temperature_max_c": 5.3,
-          "precipitation_mm": 4.4,
-          "wind_max_kmh": 1.0,
+          "description": "Pioggia a tratti intensa",
+          "icon": "🌧️",
+          "temperature_min_c": 5.4,
+          "temperature_max_c": 7.4,
+          "precipitation_mm": 27.2,
+          "wind_max_kmh": 6.0,
           "cloud_cover_percent": 100.0
         }
       ]
@@ -638,33 +638,33 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 11.0,
-          "temperature_max_c": 15.2,
+          "temperature_min_c": 11.8,
+          "temperature_max_c": 15.4,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 10.0,
-          "cloud_cover_percent": 19.0
+          "wind_max_kmh": 12.0,
+          "cloud_cover_percent": 10.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
-          "description": "Molto nuvoloso",
-          "icon": "☁️",
-          "temperature_min_c": 14.1,
-          "temperature_max_c": 15.9,
-          "precipitation_mm": 0.2,
-          "wind_max_kmh": 29.0,
-          "cloud_cover_percent": 97.0
+          "description": "Possibili piogge o rovesci",
+          "icon": "🌦️",
+          "temperature_min_c": 14.6,
+          "temperature_max_c": 15.5,
+          "precipitation_mm": 0.7,
+          "wind_max_kmh": 26.0,
+          "cloud_cover_percent": 94.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 15.8,
-          "temperature_max_c": 15.8,
-          "precipitation_mm": 0.7,
-          "wind_max_kmh": 38.0,
-          "cloud_cover_percent": 100.0
+          "description": "Pioggia probabile",
+          "icon": "🌧️",
+          "temperature_min_c": 15.4,
+          "temperature_max_c": 16.2,
+          "precipitation_mm": 9.2,
+          "wind_max_kmh": 45.0,
+          "cloud_cover_percent": 87.0
         }
       ]
     },
@@ -679,33 +679,33 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 5.0,
+          "temperature_min_c": 5.3,
           "temperature_max_c": 13.5,
           "precipitation_mm": 0.0,
           "wind_max_kmh": 6.0,
-          "cloud_cover_percent": 7.0
+          "cloud_cover_percent": 3.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Molto nuvoloso",
           "icon": "☁️",
-          "temperature_min_c": 6.2,
-          "temperature_max_c": 12.5,
-          "precipitation_mm": 0.2,
-          "wind_max_kmh": 18.0,
-          "cloud_cover_percent": 95.0
+          "temperature_min_c": 5.8,
+          "temperature_max_c": 12.9,
+          "precipitation_mm": 0.0,
+          "wind_max_kmh": 21.0,
+          "cloud_cover_percent": 88.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Molto nuvoloso",
-          "icon": "☁️",
-          "temperature_min_c": 9.8,
-          "temperature_max_c": 9.8,
-          "precipitation_mm": 0.2,
-          "wind_max_kmh": 18.0,
-          "cloud_cover_percent": 98.0
+          "description": "Parzialmente nuvoloso",
+          "icon": "⛅",
+          "temperature_min_c": 8.5,
+          "temperature_max_c": 13.9,
+          "precipitation_mm": 0.4,
+          "wind_max_kmh": 29.0,
+          "cloud_cover_percent": 56.0
         }
       ]
     },
@@ -718,34 +718,34 @@
         {
           "day_label": "Oggi",
           "date": "2026-12-16",
-          "description": "Parzialmente nuvoloso",
-          "icon": "⛅",
-          "temperature_min_c": 1.0,
-          "temperature_max_c": 10.2,
+          "description": "Prevalentemente sereno",
+          "icon": "☀️",
+          "temperature_min_c": 0.5,
+          "temperature_max_c": 9.5,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 4.0,
-          "cloud_cover_percent": 49.0
+          "wind_max_kmh": 3.0,
+          "cloud_cover_percent": 35.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Molto nuvoloso",
           "icon": "☁️",
-          "temperature_min_c": 5.7,
-          "temperature_max_c": 13.5,
-          "precipitation_mm": 0.5,
-          "wind_max_kmh": 13.0,
-          "cloud_cover_percent": 99.0
+          "temperature_min_c": 4.6,
+          "temperature_max_c": 13.2,
+          "precipitation_mm": 0.1,
+          "wind_max_kmh": 11.0,
+          "cloud_cover_percent": 96.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Molto nuvoloso",
-          "icon": "☁️",
-          "temperature_min_c": 7.8,
-          "temperature_max_c": 7.8,
-          "precipitation_mm": 0.5,
-          "wind_max_kmh": 4.0,
+          "description": "Pioggia probabile",
+          "icon": "🌧️",
+          "temperature_min_c": 6.2,
+          "temperature_max_c": 13.1,
+          "precipitation_mm": 17.0,
+          "wind_max_kmh": 17.0,
           "cloud_cover_percent": 98.0
         }
       ]
@@ -759,34 +759,34 @@
         {
           "day_label": "Oggi",
           "date": "2026-12-16",
-          "description": "Parzialmente nuvoloso",
-          "icon": "⛅",
-          "temperature_min_c": 7.9,
+          "description": "Prevalentemente sereno",
+          "icon": "☀️",
+          "temperature_min_c": 8.0,
           "temperature_max_c": 12.2,
           "precipitation_mm": 0.0,
           "wind_max_kmh": 7.0,
-          "cloud_cover_percent": 63.0
+          "cloud_cover_percent": 47.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Molto nuvoloso",
           "icon": "☁️",
-          "temperature_min_c": 8.2,
-          "temperature_max_c": 11.7,
+          "temperature_min_c": 7.8,
+          "temperature_max_c": 12.2,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 6.0,
-          "cloud_cover_percent": 98.0
+          "wind_max_kmh": 7.0,
+          "cloud_cover_percent": 97.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
           "description": "Molto nuvoloso",
           "icon": "☁️",
-          "temperature_min_c": 8.8,
-          "temperature_max_c": 8.8,
-          "precipitation_mm": 0.0,
-          "wind_max_kmh": 5.0,
+          "temperature_min_c": 8.7,
+          "temperature_max_c": 15.9,
+          "precipitation_mm": 0.2,
+          "wind_max_kmh": 19.0,
           "cloud_cover_percent": 89.0
         }
       ]
@@ -802,10 +802,10 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 7.0,
-          "temperature_max_c": 13.5,
+          "temperature_min_c": 6.3,
+          "temperature_max_c": 12.3,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 14.0,
+          "wind_max_kmh": 13.0,
           "cloud_cover_percent": 12.0
         },
         {
@@ -813,22 +813,22 @@
           "date": "2026-12-17",
           "description": "Parzialmente nuvoloso",
           "icon": "⛅",
-          "temperature_min_c": 7.2,
-          "temperature_max_c": 12.7,
+          "temperature_min_c": 7.3,
+          "temperature_max_c": 12.9,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 12.0,
-          "cloud_cover_percent": 74.0
+          "wind_max_kmh": 8.0,
+          "cloud_cover_percent": 63.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Parzialmente nuvoloso",
-          "icon": "⛅",
-          "temperature_min_c": 11.3,
-          "temperature_max_c": 11.3,
-          "precipitation_mm": 0.2,
-          "wind_max_kmh": 13.0,
-          "cloud_cover_percent": 70.0
+          "description": "Possibili piogge o rovesci",
+          "icon": "🌦️",
+          "temperature_min_c": 9.3,
+          "temperature_max_c": 13.9,
+          "precipitation_mm": 4.0,
+          "wind_max_kmh": 12.0,
+          "cloud_cover_percent": 84.0
         }
       ]
     },
@@ -843,32 +843,32 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 5.0,
-          "temperature_max_c": 12.2,
+          "temperature_min_c": 4.6,
+          "temperature_max_c": 12.7,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 3.0,
-          "cloud_cover_percent": 22.0
+          "wind_max_kmh": 4.0,
+          "cloud_cover_percent": 18.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 5.7,
-          "temperature_max_c": 11.5,
-          "precipitation_mm": 1.0,
+          "description": "Molto nuvoloso",
+          "icon": "☁️",
+          "temperature_min_c": 5.6,
+          "temperature_max_c": 11.2,
+          "precipitation_mm": 0.0,
           "wind_max_kmh": 9.0,
           "cloud_cover_percent": 99.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Molto nuvoloso",
-          "icon": "☁️",
+          "description": "Pioggia probabile",
+          "icon": "🌧️",
           "temperature_min_c": 7.8,
-          "temperature_max_c": 7.8,
-          "precipitation_mm": 0.5,
-          "wind_max_kmh": 10.0,
+          "temperature_max_c": 10.4,
+          "precipitation_mm": 18.6,
+          "wind_max_kmh": 16.0,
           "cloud_cover_percent": 98.0
         }
       ]
@@ -884,33 +884,33 @@
           "date": "2026-12-16",
           "description": "Prevalentemente sereno",
           "icon": "☀️",
-          "temperature_min_c": 3.8,
-          "temperature_max_c": 13.2,
+          "temperature_min_c": 3.5,
+          "temperature_max_c": 13.7,
           "precipitation_mm": 0.0,
           "wind_max_kmh": 6.0,
-          "cloud_cover_percent": 28.0
+          "cloud_cover_percent": 18.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Molto nuvoloso",
           "icon": "☁️",
-          "temperature_min_c": 6.2,
-          "temperature_max_c": 14.2,
-          "precipitation_mm": 0.5,
-          "wind_max_kmh": 11.0,
+          "temperature_min_c": 4.4,
+          "temperature_max_c": 13.9,
+          "precipitation_mm": 0.2,
+          "wind_max_kmh": 9.0,
           "cloud_cover_percent": 99.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 11.3,
-          "temperature_max_c": 11.3,
-          "precipitation_mm": 0.7,
-          "wind_max_kmh": 14.0,
-          "cloud_cover_percent": 100.0
+          "description": "Pioggia probabile",
+          "icon": "🌧️",
+          "temperature_min_c": 10.8,
+          "temperature_max_c": 14.6,
+          "precipitation_mm": 14.3,
+          "wind_max_kmh": 17.0,
+          "cloud_cover_percent": 96.0
         }
       ]
     },
@@ -925,33 +925,33 @@
           "date": "2026-12-16",
           "description": "Parzialmente nuvoloso",
           "icon": "⛅",
-          "temperature_min_c": -0.7,
-          "temperature_max_c": 6.2,
+          "temperature_min_c": -1.7,
+          "temperature_max_c": 5.7,
           "precipitation_mm": 0.0,
           "wind_max_kmh": 2.0,
-          "cloud_cover_percent": 64.0
+          "cloud_cover_percent": 72.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Possibili piogge o rovesci",
           "icon": "🌦️",
-          "temperature_min_c": 0.7,
-          "temperature_max_c": 4.5,
-          "precipitation_mm": 4.4,
-          "wind_max_kmh": 7.0,
+          "temperature_min_c": 0.9,
+          "temperature_max_c": 4.4,
+          "precipitation_mm": 1.6,
+          "wind_max_kmh": 5.0,
           "cloud_cover_percent": 100.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 3.3,
-          "temperature_max_c": 3.3,
-          "precipitation_mm": 2.4,
-          "wind_max_kmh": 4.0,
-          "cloud_cover_percent": 100.0
+          "description": "Pioggia probabile",
+          "icon": "🌧️",
+          "temperature_min_c": 3.4,
+          "temperature_max_c": 5.2,
+          "precipitation_mm": 6.6,
+          "wind_max_kmh": 7.0,
+          "cloud_cover_percent": 99.0
         }
       ]
     },
@@ -964,35 +964,35 @@
         {
           "day_label": "Oggi",
           "date": "2026-12-16",
-          "description": "Prevalentemente sereno",
-          "icon": "☀️",
-          "temperature_min_c": 2.8,
-          "temperature_max_c": 9.5,
-          "precipitation_mm": 0.0,
-          "wind_max_kmh": 4.0,
-          "cloud_cover_percent": 40.0
+          "description": "Parzialmente nuvoloso",
+          "icon": "⛅",
+          "temperature_min_c": 2.3,
+          "temperature_max_c": 9.2,
+          "precipitation_mm": 0.1,
+          "wind_max_kmh": 5.0,
+          "cloud_cover_percent": 51.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Possibili piogge o rovesci",
           "icon": "🌦️",
-          "temperature_min_c": 7.0,
-          "temperature_max_c": 9.2,
-          "precipitation_mm": 4.6,
+          "temperature_min_c": 6.8,
+          "temperature_max_c": 8.6,
+          "precipitation_mm": 2.4,
           "wind_max_kmh": 7.0,
           "cloud_cover_percent": 100.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
+          "description": "Pioggia a tratti intensa",
+          "icon": "🌧️",
           "temperature_min_c": 9.5,
-          "temperature_max_c": 9.5,
-          "precipitation_mm": 2.2,
-          "wind_max_kmh": 11.0,
-          "cloud_cover_percent": 100.0
+          "temperature_max_c": 12.6,
+          "precipitation_mm": 24.5,
+          "wind_max_kmh": 26.0,
+          "cloud_cover_percent": 98.0
         }
       ]
     },
@@ -1007,33 +1007,33 @@
           "date": "2026-12-16",
           "description": "Molto nuvoloso",
           "icon": "☁️",
-          "temperature_min_c": -0.6,
-          "temperature_max_c": 4.9,
+          "temperature_min_c": 0.8,
+          "temperature_max_c": 5.5,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 4.0,
-          "cloud_cover_percent": 97.0
+          "wind_max_kmh": 7.0,
+          "cloud_cover_percent": 98.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Possibili piogge o rovesci",
           "icon": "🌦️",
-          "temperature_min_c": 4.2,
-          "temperature_max_c": 8.5,
-          "precipitation_mm": 2.4,
-          "wind_max_kmh": 12.0,
+          "temperature_min_c": 3.9,
+          "temperature_max_c": 8.2,
+          "precipitation_mm": 1.1,
+          "wind_max_kmh": 10.0,
           "cloud_cover_percent": 100.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 7.5,
-          "temperature_max_c": 7.5,
-          "precipitation_mm": 2.2,
-          "wind_max_kmh": 14.0,
-          "cloud_cover_percent": 100.0
+          "description": "Pioggia probabile",
+          "icon": "🌧️",
+          "temperature_min_c": 6.3,
+          "temperature_max_c": 11.4,
+          "precipitation_mm": 15.5,
+          "wind_max_kmh": 13.0,
+          "cloud_cover_percent": 95.0
         }
       ]
     },
@@ -1046,35 +1046,35 @@
         {
           "day_label": "Oggi",
           "date": "2026-12-16",
-          "description": "Prevalentemente sereno",
-          "icon": "☀️",
-          "temperature_min_c": 3.0,
-          "temperature_max_c": 6.7,
+          "description": "Parzialmente nuvoloso",
+          "icon": "⛅",
+          "temperature_min_c": 2.5,
+          "temperature_max_c": 6.0,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 5.0,
-          "cloud_cover_percent": 38.0
+          "wind_max_kmh": 4.0,
+          "cloud_cover_percent": 49.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
           "description": "Possibili piogge o rovesci",
           "icon": "🌦️",
-          "temperature_min_c": 3.7,
-          "temperature_max_c": 7.3,
-          "precipitation_mm": 3.7,
-          "wind_max_kmh": 11.0,
-          "cloud_cover_percent": 99.0
+          "temperature_min_c": 3.6,
+          "temperature_max_c": 6.6,
+          "precipitation_mm": 2.0,
+          "wind_max_kmh": 8.0,
+          "cloud_cover_percent": 100.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 8.0,
-          "temperature_max_c": 8.0,
-          "precipitation_mm": 4.9,
-          "wind_max_kmh": 16.0,
-          "cloud_cover_percent": 100.0
+          "description": "Pioggia a tratti intensa",
+          "icon": "🌧️",
+          "temperature_min_c": 6.0,
+          "temperature_max_c": 9.4,
+          "precipitation_mm": 28.7,
+          "wind_max_kmh": 20.0,
+          "cloud_cover_percent": 78.0
         }
       ]
     },
@@ -1089,33 +1089,33 @@
           "date": "2026-12-16",
           "description": "Parzialmente nuvoloso",
           "icon": "⛅",
-          "temperature_min_c": 7.2,
-          "temperature_max_c": 12.2,
+          "temperature_min_c": 5.6,
+          "temperature_max_c": 11.7,
           "precipitation_mm": 0.0,
-          "wind_max_kmh": 10.0,
-          "cloud_cover_percent": 53.0
+          "wind_max_kmh": 8.0,
+          "cloud_cover_percent": 48.0
         },
         {
           "day_label": "Domani",
           "date": "2026-12-17",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 8.0,
-          "temperature_max_c": 12.5,
-          "precipitation_mm": 1.5,
-          "wind_max_kmh": 20.0,
-          "cloud_cover_percent": 99.0
+          "description": "Molto nuvoloso",
+          "icon": "☁️",
+          "temperature_min_c": 7.6,
+          "temperature_max_c": 11.9,
+          "precipitation_mm": 0.4,
+          "wind_max_kmh": 15.0,
+          "cloud_cover_percent": 98.0
         },
         {
           "day_label": "Dopodomani",
           "date": "2026-12-18",
-          "description": "Possibili piogge o rovesci",
-          "icon": "🌦️",
-          "temperature_min_c": 10.0,
-          "temperature_max_c": 10.0,
-          "precipitation_mm": 1.0,
-          "wind_max_kmh": 18.0,
-          "cloud_cover_percent": 100.0
+          "description": "Pioggia a tratti intensa",
+          "icon": "🌧️",
+          "temperature_min_c": 9.3,
+          "temperature_max_c": 12.4,
+          "precipitation_mm": 21.4,
+          "wind_max_kmh": 24.0,
+          "cloud_cover_percent": 98.0
         }
       ]
     }
